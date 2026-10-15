@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-${\color{red}Jacque/Ghoul/Bee,~~~They/Them~~~It/Its}$
+${\color{red}Jacque/Ghoul/Bee,~~~They/Them~~~}$
 <p align="center">
 A bit of a freak. Very autistic.
 <p align="center">
