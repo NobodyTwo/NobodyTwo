@@ -58,6 +58,5 @@ I'm almost always in the 18+ server. If I'm on safe server it's because I'm hang
 > * MHA fans (unless we're already friends)
 > * Genital/NSFW ponies/pony sex weirdos
 > * Anyone who unironically says no doubles about kinning/liking a popular character
-> * Ren/jokerofwildcards and their friends
 
 #
