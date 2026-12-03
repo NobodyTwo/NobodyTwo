@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-${\color{red}Jacque/Ghoul/Bee,~~~They/Them~~~}$
+Jacque/Ghoul/Bee, They/Them
 <p align="center">
 A bit of a freak. Very autistic.
 <p align="center">
@@ -36,23 +36,18 @@ I'm almost always in the 18+ server. If I'm on safe server it's because I'm hang
 [Fang tutorial cause people keep asking](https://github.com/NobodyTwo/Fang-Tutorial/blob/main/README.md)
 #
 
-> ## ${\color{red}Current~Interests}$
-> * Sky: Children of the Light
-> * BFB/Tpot
-> * Stardew Valley
-> ## ${\color{red}Other~Interests}$
-> * Shows: JoJo's Bizarre Adventure, Demon Slayer, Dungeon Meshi, Frieren, The Amazing Digital Circus, The Apothecary Diaries, Bungou Stray Dogs, Witch Hat Atelier, My Dress-Up Darling, Lucky Star, Horimiya, Spy x Family, Black Clover <br>+ a lot more but I only wanted to type some notable ones
+> ## Interests
+> * Shows: JoJo's Bizarre Adventure, Demon Slayer, Dungeon Meshi, Frieren, The Amazing Digital Circus, BFDI/BFB/TPOT, The Apothecary Diaries, Bungou Stray Dogs, Witch Hat Atelier, My Dress-Up Darling, Spy x Family <br>+ a lot more but I only wanted to type some notable ones
 > 
-> * Games: Genshin Impact, Neverness to Everness, Honkai: Star Rail, Regretevator, Wobbledogs, Cookie Run: Kingdom, Date Everything, Among Us, Ultrakill, Ensemble Stars <br> - I'm a pretty casual gamer for the most part so please don't expect me to know everything about everything I play thanks
+> * Games: Genshin Impact, Sky: Children of the Light, Stardew Valley, Minecraft, Regretevator, Wobbledogs, Cookie Run: Kingdom, Date Everything, Among Us, Ultrakill, Ensemble Stars <br> - I'm a pretty casual gamer for the most part so please don't expect me to know everything about everything I play thanks
 > * Other things I like: Cats, knitting, clowns, vtubers, making music, sometimes drawing
 #
 
-> ## ${\color{red}DNI}$
+> ## DNI
 > * Bigots - Homophobic/transphobic/racist/etc
 > * Minors on 18+ gtfo you shouldn't be here
 > * Proshippers - Yes, this includes adopted siblings
 > * People who don't like cats (this sounds silly but I have trauma)
-> * Vivziepop media ponies (I'll hide if you linger nearby for too long)
 > * Yarichin ponies (I block on sight)
 > * DMMD fans (I usually block on sight unless you're friends with one of my friends)
 > * MHA fans (unless we're already friends)
